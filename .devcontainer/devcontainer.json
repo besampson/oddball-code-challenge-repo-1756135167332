@@ -1,0 +1,59 @@
+{
+  "name": "Multi-Stack Coding Challenge",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.11"
+    },
+    "ghcr.io/devcontainers/features/ruby:1": {
+      "version": "3.2"
+    },
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21"
+    },
+    "ghcr.io/devcontainers/features/terraform:1": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers-contrib/features/aws-cli:2": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "eamodio.gitlens",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "ms-vscode.vscode-typescript-next",
+        "xabikos.JavaScriptSnippets",
+        "dsznajder.es7-react-js-snippets",
+        "formulahendry.auto-close-tag",
+        "formulahendry.auto-rename-tag",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "rebornix.ruby",
+        "wingrunr21.vscode-ruby",
+        "castwide.solargraph",
+        "hridoy.rails-snippets",
+        "vscjava.vscode-java-pack",
+        "hashicorp.terraform",
+        "amazonwebservices.aws-toolkit-vscode",
+        "msjsdiag.vscode-react-native",
+        "redhat.vscode-yaml",
+        "timonwong.shellcheck",
+        "yzhang.markdown-all-in-one"
+      ]
+    }
+  },
+  "forwardPorts": [
+    3000,
+    3001,
+    4000,
+    8080,
+    5000,
+    8000
+  ],
+  "postCreateCommand": "echo 'Devcontainer ready!'"
+}
